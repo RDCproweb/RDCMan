@@ -1,5 +1,8 @@
 # RDCMan - Remote Desktop Connection Manager
 
+Download latest version from Releases:       
+https://github.com/rdvex/RDCMan/releases/tag/v3.23
+
 ## Introduction
 
 Remote Desktop Connection Manager (RDCMan) is a Windows utility for managing multiple Remote Desktop Protocol (RDP) sessions from a single interface. It is designed for system administrators, support engineers, and IT operations teams that connect to Windows servers, workstations, and virtual machines. Instead of opening separate Remote Desktop Connection windows, administrators can organize computers into a server tree, save connection settings, and open sessions as needed.
@@ -14,7 +17,7 @@ Typical uses include routine server administration, troubleshooting, patch verif
 
 Create or open an RDCMan configuration file, then add a server group for each logical environment. For example, create groups named Production, Test, and Domain Controllers, and add the relevant host names or IP addresses. Nested groups are useful when infrastructure is divided by site, business unit, or platform. This server tree makes large collections of RDP connections easier to navigate.
 
-Configure common properties at group level. These may include logon credentials, Remote Desktop gateway, connection settings, and display preferences. Child servers can inherit these values, reducing duplicated configuration. Open an individual server's properties to override a setting when necessary, such as using a dedicated administrator account or a lower display resolution for a host on a limited connection.
+Configure common properties at group level. These may include logon credentials, Remote Desktop gateway, connection settings, and display preferences. Child servers can inherit these values, reducing duplicated configuration. Open an individual server's properties to override a setting when necessary, such as using a dedicated administrator account or a lower display resolution for a host on a limited connection
 
 For each connection, verify the computer name, authentication details, and gateway settings before connecting. Display options let administrators select a fixed resolution or use the available desktop size. Local resource settings control whether supported devices, drives, printers, clipboard data, and audio are redirected to the remote session. Enable only the redirection features required for the task; unnecessary device sharing can introduce security and operational risks.
 
